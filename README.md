@@ -10,6 +10,12 @@ AI/LLM Engineer & Builder | Production agentic systems: reasoning loops, RAG, mu
 
 **Currently exploring:** reasoning agents at scale, LoRA fine-tuning for domain models, evaluation frameworks for agentic systems.
 
+### Selected projects
+
+<a href="https://github.com/can-budget/budget"><img src="https://raw.githubusercontent.com/can-budget/budget/main/docs/assets/social-preview.png" alt="Can / Можно — a shared budget, one daily number" width="560"></a>
+
+**[Can / Можно](https://github.com/can-budget/budget)** — native iPhone budgeting app with Home and Lock Screen widgets, durable offline sync, and a self-hosted FastAPI + PostgreSQL backend. MIT licensed.
+
 **Find me:**
 
 - [Telegram](https://t.me/last_refuge_truth) — Russian, daily AI/production thoughts
