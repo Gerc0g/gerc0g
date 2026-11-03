@@ -12,6 +12,18 @@ AI/LLM Engineer & Builder | Production agentic systems: reasoning loops, RAG, mu
 
 **Projects**
 
+<a href="https://github.com/JustChimera/Voxtant"><img align="right" src="https://raw.githubusercontent.com/JustChimera/Voxtant/main/assets/brand/profile-icon.png" width="84" height="84" alt="Voxtant"></a>
+
+**[Voxtant](https://github.com/JustChimera/Voxtant)** — Your live interpreter.
+
+A native macOS speech translator with a floating glass panel, mixed-language rules and local recordings. Swift / SwiftUI · OpenRouter · MIT · experimental.
+
+Переводчик речи для Mac: панель поверх рабочих окон, настраиваемые языки, транскрипция и перевод на диске.
+
+[English](https://github.com/JustChimera/Voxtant#readme) · [Русский](https://github.com/JustChimera/Voxtant/blob/main/README.ru.md) · [Mac builds](https://github.com/JustChimera/Voxtant/releases)
+
+<br clear="right">
+
 - **[Can / Можно](https://github.com/can-budget/budget)** — shared budgeting for iPhone. SwiftUI, WidgetKit, FastAPI, PostgreSQL.
 
 **Find me:**
